@@ -90,7 +90,7 @@ export function Hero({ onExploreClick: _onExploreClick }: HeroProps) {
             'Computer Science undergraduate crafting full-stack web apps, computer vision systems, and real-world IoT hardware.',
         }}
         portrait={{
-          src: '/hero/sanjay-portrait.png',
+          src: '/hero/sanjay-portrait.webp',
           alt: 'Sanjay R portrait',
           width: 527,
           height: 1046,
@@ -112,9 +112,11 @@ export function Hero({ onExploreClick: _onExploreClick }: HeroProps) {
         className="pointer-events-none absolute top-[53vh] right-[4vw] md:top-auto md:right-[2vw] md:bottom-[2.5vh] z-30 w-[82px] sm:w-[110px] lg:w-[126px] aspect-[420/408] will-change-transform"
       >
         <img
-          src="/hero/sanjay-beach-cutout.png"
+          src="/hero/sanjay-beach-cutout.webp"
           alt="Sanjay R"
           draggable={false}
+          decoding="async"
+          fetchPriority="high"
           className="size-full object-contain object-bottom drop-shadow-[0_12px_24px_rgba(27,25,22,0.18)]"
         />
       </div>

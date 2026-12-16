@@ -221,6 +221,7 @@ function ReviewCard({
               loop
               autoPlay
               playsInline
+              preload="metadata"
               className="size-full object-cover"
             />
             <button
@@ -249,6 +250,8 @@ function ReviewCard({
             src={review.image}
             alt={review.name}
             draggable={false}
+            loading="lazy"
+            decoding="async"
             style={{ objectPosition: review.focus }}
             className={`w-full shrink-0 select-none rounded-[12px] object-cover ${
               fill ? "h-[44%] @min-[560px]:h-full @min-[560px]:w-[50%]" : "aspect-[4/3]"
@@ -270,6 +273,8 @@ function ReviewCard({
             src={review.image}
             alt={review.figureLabel ?? review.name}
             draggable={false}
+            loading="lazy"
+            decoding="async"
             style={{ objectPosition: review.focus ?? "50% 35%" }}
             className={`w-full shrink-0 select-none rounded-[12px] object-cover ${
               fill ? "h-[44%] @min-[560px]:h-full @min-[560px]:w-[52%]" : "aspect-[4/3]"

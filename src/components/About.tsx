@@ -11,7 +11,7 @@ export function About() {
         eyebrow="// About me"
         heading="Designing interfaces & engineering intelligent systems."
         portraitImage={{
-          src: '/about/sanjay-hdr-cutout.png',
+          src: '/about/sanjay-hdr-cutout.webp',
           alt: 'Sanjay R HDR portrait',
         }}
       />

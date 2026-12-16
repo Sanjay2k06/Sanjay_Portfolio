@@ -299,6 +299,7 @@ export function WorksWheel({
                       src={item.image}
                       alt={item.title}
                       draggable={false}
+                      decoding="async"
                       className="size-full object-cover object-top"
                     />
                     {action && item.href ? (

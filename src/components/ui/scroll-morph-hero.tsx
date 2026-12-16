@@ -77,6 +77,8 @@ function FlipCard({
           <img
             src={src}
             alt={title || `milestone-${index + 1}`}
+            loading="eager"
+            decoding="async"
             className="h-full w-full object-cover object-[50%_28%]"
           />
           <div className="absolute inset-0 bg-black/10 transition-colors group-hover:bg-transparent" />
@@ -102,16 +104,16 @@ function FlipCard({
 const MAX_SCROLL = 2400;
 
 const DEFAULT_ITEMS: ScrollMorphCardItem[] = [
-  { src: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=85", title: "Neural Hardware", tag: "Systems" },
-  { src: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1080&q=85", title: "Cipher Shield", tag: "Security" },
-  { src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1080&q=85", title: "Telemetry Mesh", tag: "Cloud" },
-  { src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1080&q=85", title: "Liquid Canvas", tag: "Design" },
-  { src: "https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1080&q=85", title: "Shader Light", tag: "WebGL" },
-  { src: "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1080&q=85", title: "Minimal Silk", tag: "Editorial" },
-  { src: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1080&q=85", title: "Product Craft", tag: "Strategy" },
-  { src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1080&q=85", title: "Architecture", tag: "Structure" },
-  { src: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1080&q=85", title: "Studio Build", tag: "Full Stack" },
-  { src: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1080&q=85", title: "Signal Stream", tag: "AI Vision" },
+  { src: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Neural Hardware", tag: "Systems" },
+  { src: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Cipher Shield", tag: "Security" },
+  { src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Telemetry Mesh", tag: "Cloud" },
+  { src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Liquid Canvas", tag: "Design" },
+  { src: "https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Shader Light", tag: "WebGL" },
+  { src: "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Minimal Silk", tag: "Editorial" },
+  { src: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Product Craft", tag: "Strategy" },
+  { src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Architecture", tag: "Structure" },
+  { src: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Studio Build", tag: "Full Stack" },
+  { src: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=480&q=75&fm=webp", title: "Signal Stream", tag: "AI Vision" },
 ];
 
 const lerp = (start: number, end: number, t: number) => start * (1 - t) + end * t;

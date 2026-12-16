@@ -25,7 +25,7 @@ export interface AboutUsPage30Props {
 }
 
 const DEFAULT_PORTRAIT: PortraitImage = {
-  src: '/about/sanjay-hdr-cutout.png',
+  src: '/about/sanjay-hdr-cutout.webp',
   alt: 'Sanjay R HDR portrait',
 };
 
@@ -139,6 +139,8 @@ const AboutPortraitSlot = ({ portrait }: { portrait: PortraitImage }) => (
       src={portrait.src}
       alt={portrait.alt}
       draggable={false}
+      decoding="async"
+      fetchPriority="high"
       className="size-full object-contain object-bottom drop-shadow-[0_24px_48px_rgba(27,25,22,0.16)]"
     />
   </div>

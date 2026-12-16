@@ -87,10 +87,10 @@ const MORPH_HERO_ITEMS: ScrollMorphCardItem[] = [
   { src: '/achievements/plaque-portrait-alumni-mentor.jpg', title: 'Mentor Appreciation', tag: 'Campus' },
   { src: '/achievements/annual-day-stage-duo.jpg', title: 'Stage Recognition', tag: 'Alumni' },
   { src: '/achievements/annual-day-stage-group-01.jpg', title: 'Leadership Group', tag: 'Awards' },
-  { src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1080&q=85', title: 'Embedded Hardware', tag: 'ESP32 · IoT' },
-  { src: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1080&q=85', title: 'Cipher Security', tag: 'ML · Cyber' },
-  { src: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1080&q=85', title: 'Interface Craft', tag: 'React · TS' },
-  { src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1080&q=85', title: 'System Engineering', tag: 'Full Stack' },
+  { src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Embedded Hardware', tag: 'ESP32 · IoT' },
+  { src: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Cipher Security', tag: 'ML · Cyber' },
+  { src: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Interface Craft', tag: 'React · TS' },
+  { src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'System Engineering', tag: 'Full Stack' },
 ];
 
 type AchievementsAndEducationProps = {
@@ -308,6 +308,7 @@ export function AchievementsAndEducation({
             src="/achievements/virtual-private-world-gate.jpg"
             alt="Virtual Private World Portal"
             loading="lazy"
+            decoding="async"
             className="size-full object-cover object-[50%_38%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1B1916]/85 via-transparent to-[#1B1916]/25" />

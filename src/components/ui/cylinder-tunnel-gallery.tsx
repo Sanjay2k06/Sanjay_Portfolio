@@ -63,9 +63,9 @@ const DEFAULT_IMAGES: TunnelImage[] = [
   { src: "/projects/phishing-detection.jpg", alt: "InnoClash 26 1st Prize — AI Phishing Detection" },
   { src: "/projects/smart-blind-stick.jpg", alt: "Innovators Day 3rd Prize — Smart Blind Stick" },
   { src: "/projects/theatre-security.jpg", alt: "Computer Vision Theatre Security System" },
-  { src: "/previews/mustardworks.png", alt: "MustardWorks Platform" },
-  { src: "/previews/transwagon.png", alt: "Transwagon Logistics" },
-  { src: "/previews/isai.png", alt: "Isai Hospitality" },
+  { src: "/previews/mustardworks.webp", alt: "MustardWorks Platform" },
+  { src: "/previews/transwagon.webp", alt: "Transwagon Logistics" },
+  { src: "/previews/isai.webp", alt: "Isai Hospitality" },
 ];
 
 const CSS =

@@ -22,8 +22,8 @@ export interface HeroToAboutMorphProps {
  * portrait (`[data-about-morph-target]`), bending and expanding mid-flight into position.
  */
 export function HeroToAboutMorph({
-  heroCutoutSrc = '/hero/sanjay-beach-cutout.png',
-  aboutCutoutSrc = '/about/sanjay-hdr-cutout.png',
+  heroCutoutSrc = '/hero/sanjay-beach-cutout.webp',
+  aboutCutoutSrc = '/about/sanjay-hdr-cutout.webp',
 }: HeroToAboutMorphProps) {
   const flyerRef = useRef<HTMLDivElement>(null);
   const heroLayerRef = useRef<HTMLImageElement>(null);
@@ -136,6 +136,7 @@ export function HeroToAboutMorph({
         ref={heroLayerRef}
         src={heroCutoutSrc}
         alt=""
+        decoding="async"
         className="absolute inset-0 size-full object-contain object-bottom drop-shadow-[0_24px_48px_rgba(27,25,22,0.16)]"
         style={{ opacity: 1 }}
       />
@@ -143,6 +144,7 @@ export function HeroToAboutMorph({
         ref={aboutLayerRef}
         src={aboutCutoutSrc}
         alt=""
+        decoding="async"
         className="relative z-10 size-full object-contain object-bottom drop-shadow-[0_24px_48px_rgba(27,25,22,0.18)]"
         style={{ opacity: 0 }}
       />
