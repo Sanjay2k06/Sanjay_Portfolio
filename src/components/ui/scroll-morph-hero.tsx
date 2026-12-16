@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useMemo, useRef } from "react";
 import { motion, useTransform, useSpring, useMotionValue } from "framer-motion";
-import { ArrowDownRight } from "lucide-react";
 
 export type AnimationPhase = "scatter" | "line" | "circle" | "bottom-strip";
 
@@ -347,16 +346,6 @@ export default function ScrollMorphHero({
           <p className="text-sm sm:text-base text-[#4E493F] max-w-lg leading-relaxed">
             {arcDescription}
           </p>
-          {scrollPct >= 88 ? (
-            <button
-              type="button"
-              onClick={triggerComplete}
-              className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#1B1916] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#F3F2EC] shadow-lg transition-transform hover:scale-105 cursor-pointer"
-            >
-              Continue to Contact
-              <ArrowDownRight className="size-3.5" />
-            </button>
-          ) : null}
         </motion.div>
 
         {/* Enlarged Cards Container */}

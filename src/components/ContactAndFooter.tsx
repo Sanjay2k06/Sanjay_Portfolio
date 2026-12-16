@@ -59,14 +59,8 @@ export function ContactAndFooter() {
       <section
         id="contact"
         aria-label="Contact"
-        className="relative w-full h-[100svh] min-h-[680px] overflow-hidden bg-transparent"
+        className="relative z-0 w-full h-[100svh] min-h-[680px] overflow-hidden bg-transparent"
       >
-        <div className="pointer-events-none absolute top-5 sm:top-7 left-[4vw] z-20">
-          <h2 className="font-display font-bold uppercase tracking-[-0.025em] leading-[1.0] text-2xl sm:text-4xl lg:text-5xl text-[#1B1916]">
-            CONTACT.
-          </h2>
-        </div>
-
         <SealedPopupLetter
           height="100svh"
           name={CONTACT_INFO.name}
