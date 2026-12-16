@@ -6,101 +6,101 @@ import { ZoomThrough, type ZoomPhoto } from './ui/zoom-through';
 
 const ACHIEVEMENT_ZOOM_ITEMS: ZoomPhoto[] = [
   {
-    src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg',
+    src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg?v=2',
     alt: "InnoClash '26 SDG Winner — 1st Prize International Hackathon Ceremony",
   },
   {
-    src: '/achievements/alumni-appreciation-led-backdrop.jpg',
+    src: '/achievements/alumni-appreciation-led-backdrop.jpg?v=2',
     alt: 'R. Sanjay Alumni Appreciation Award Backdrop',
   },
   {
-    src: '/achievements/live-jury-product-demo.jpg',
+    src: '/achievements/live-jury-product-demo.jpg?v=2',
     alt: 'Smart Panel Live Jury Demonstration',
   },
   {
-    src: '/achievements/innoclash-26-first-prize-winner.jpg',
+    src: '/achievements/innoclash-26-first-prize-winner.jpg?v=2',
     alt: "InnoClash '26 1st Prize Winner Trophy and Cheque",
   },
   {
-    src: '/achievements/technical-pitch-qa-session.jpg',
+    src: '/achievements/technical-pitch-qa-session.jpg?v=2',
     alt: 'Technical Pitch and Live Q&A Presentation',
   },
   {
-    src: '/achievements/hackathon-booth-showcase.jpg',
+    src: '/achievements/hackathon-booth-showcase.jpg?v=2',
     alt: 'Hackathon Expo Booth Project Demonstration',
   },
   {
-    src: '/achievements/plaque-portrait-alumni-mentor.jpg',
+    src: '/achievements/plaque-portrait-alumni-mentor.jpg?v=2',
     alt: 'Token of Gratitude Plaque Portrait',
   },
   {
-    src: '/achievements/annual-day-stage-award-01.jpg',
+    src: '/achievements/annual-day-stage-award-01.jpg?v=2',
     alt: 'Annual Day Alumni Honor Presentation',
   },
   {
-    src: '/achievements/annual-day-stage-award-02.jpg',
+    src: '/achievements/annual-day-stage-award-02.jpg?v=2',
     alt: 'Annual Day Stage Recognition Moment',
   },
   {
-    src: '/achievements/annual-day-stage-award-03.jpg',
+    src: '/achievements/annual-day-stage-award-03.jpg?v=2',
     alt: 'Alumni Honor With School Leadership',
   },
   {
-    src: '/achievements/auditorium-reception-guests-01.jpg',
+    src: '/achievements/auditorium-reception-guests-01.jpg?v=2',
     alt: 'Annual Gala Reception With Dignitaries',
   },
   {
-    src: '/achievements/annual-day-stage-duo.jpg',
+    src: '/achievements/annual-day-stage-duo.jpg?v=2',
     alt: 'Alumni Felicitation Stage Recognition',
   },
   {
-    src: '/achievements/annual-day-stage-group-01.jpg',
+    src: '/achievements/annual-day-stage-group-01.jpg?v=2',
     alt: 'Faculty & Alumni Award Stage Group',
   },
 ];
 
 const ACHIEVEMENT_TILES: TunnelImage[] = [
-  { src: '/achievements/innoclash-26-first-prize-winner.jpg', alt: "InnoClash '26 SDG Winner — 1st Prize Cheque & Trophy" },
-  { src: '/achievements/alumni-appreciation-led-backdrop.jpg', alt: 'R. Sanjay Alumni Appreciation Award Backdrop' },
-  { src: '/achievements/live-jury-product-demo.jpg', alt: 'Smart Panel Live Jury Demonstration' },
-  { src: '/achievements/technical-pitch-qa-session.jpg', alt: 'Technical Pitch & Live Q&A Presentation' },
-  { src: '/achievements/hackathon-booth-showcase.jpg', alt: 'Hackathon Expo Booth Project Demonstration' },
-  { src: '/achievements/plaque-portrait-alumni-mentor.jpg', alt: 'Token of Gratitude Plaque Celebration' },
-  { src: '/achievements/annual-day-stage-award-01.jpg', alt: 'Annual Day Alumni Honor Presentation' },
-  { src: '/achievements/auditorium-reception-guests-01.jpg', alt: 'Annual Gala Reception With Dignitaries' },
+  { src: '/achievements/innoclash-26-first-prize-winner.jpg?v=2', alt: "InnoClash '26 SDG Winner — 1st Prize Cheque & Trophy" },
+  { src: '/achievements/alumni-appreciation-led-backdrop.jpg?v=2', alt: 'R. Sanjay Alumni Appreciation Award Backdrop' },
+  { src: '/achievements/live-jury-product-demo.jpg?v=2', alt: 'Smart Panel Live Jury Demonstration' },
+  { src: '/achievements/technical-pitch-qa-session.jpg?v=2', alt: 'Technical Pitch & Live Q&A Presentation' },
+  { src: '/achievements/hackathon-booth-showcase.jpg?v=2', alt: 'Hackathon Expo Booth Project Demonstration' },
+  { src: '/achievements/plaque-portrait-alumni-mentor.jpg?v=2', alt: 'Token of Gratitude Plaque Celebration' },
+  { src: '/achievements/annual-day-stage-award-01.jpg?v=2', alt: 'Annual Day Alumni Honor Presentation' },
+  { src: '/achievements/auditorium-reception-guests-01.jpg?v=2', alt: 'Annual Gala Reception With Dignitaries' },
 ];
 
 const MORPH_HERO_ITEMS: ScrollMorphCardItem[] = [
-  { src: '/achievements/innoclash-26-first-prize-winner.jpg', title: "InnoClash '26 — 1st Prize", tag: 'SDG Winner' },
-  { src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg', title: 'Cheque & Trophy Ceremony', tag: 'Hackathon' },
-  { src: '/achievements/alumni-appreciation-led-backdrop.jpg', title: 'Alumni Honor Backdrop', tag: 'Recognition' },
-  { src: '/achievements/live-jury-product-demo.jpg', title: 'Smart Panel Jury Demo', tag: 'Evaluation' },
-  { src: '/achievements/technical-pitch-qa-session.jpg', title: 'Technical Pitch & Q&A', tag: 'Presentation' },
-  { src: '/achievements/hackathon-booth-showcase.jpg', title: 'Expo Booth Walkthrough', tag: 'Prototype' },
-  { src: '/achievements/faculty-prototype-evaluation.jpg', title: 'Faculty Prototype Review', tag: 'Mentorship' },
-  { src: '/achievements/hall-portrait-with-faculty.jpg', title: 'Campus Mentor Moment', tag: 'Faculty' },
-  { src: '/achievements/plaque-portrait-alumni-mentor.jpg', title: 'Token of Gratitude Plaque', tag: 'Alumni' },
-  { src: '/achievements/plaque-portrait-faculty-01.jpg', title: 'Academic Felicitation I', tag: 'Honor' },
-  { src: '/achievements/plaque-portrait-faculty-02.jpg', title: 'Academic Felicitation II', tag: 'Plaque' },
-  { src: '/achievements/plaque-portrait-faculty-03.jpg', title: 'Faculty Appreciation', tag: 'Award' },
-  { src: '/achievements/plaque-portrait-faculty-04.jpg', title: 'Educator Recognition', tag: 'Milestone' },
-  { src: '/achievements/annual-day-stage-award-01.jpg', title: 'Annual Day Stage I', tag: 'Ceremony' },
-  { src: '/achievements/annual-day-stage-award-02.jpg', title: 'Annual Day Stage II', tag: 'Celebration' },
-  { src: '/achievements/annual-day-stage-award-03.jpg', title: 'Stage Felicitation I', tag: 'Leadership' },
-  { src: '/achievements/annual-day-stage-award-04.jpg', title: 'Stage Felicitation II', tag: 'Honor' },
-  { src: '/achievements/annual-day-stage-award-05.jpg', title: 'Dignitary Award Presentation', tag: 'Stage' },
-  { src: '/achievements/annual-day-stage-award-06.jpg', title: 'Alumni Award Tribute', tag: 'Campus' },
-  { src: '/achievements/annual-day-stage-award-07.jpg', title: 'Main Stage Commendation', tag: 'Alumni' },
-  { src: '/achievements/annual-day-stage-award-08.jpg', title: 'Evening Ceremony Honor', tag: 'Recognition' },
-  { src: '/achievements/annual-day-stage-duo.jpg', title: 'Alumni Plaque Portrait', tag: 'Gratitude' },
-  { src: '/achievements/annual-day-stage-group-01.jpg', title: 'Faculty & Alumni Group I', tag: 'Celebration' },
-  { src: '/achievements/annual-day-stage-group-02.jpg', title: 'Faculty & Alumni Group II', tag: 'Team' },
-  { src: '/achievements/auditorium-reception-guests-01.jpg', title: 'Auditorium Gala Reception I', tag: 'Dignitaries' },
-  { src: '/achievements/auditorium-reception-guests-02.jpg', title: 'Convocation Guest Group', tag: 'Event' },
-  { src: '/achievements/auditorium-reception-guests-03.jpg', title: 'Red Carpet Welcome', tag: 'Leadership' },
-  { src: '/achievements/auditorium-reception-guests-04.jpg', title: 'Annual Gala Celebration', tag: 'Reception' },
-  { src: '/achievements/auditorium-reception-guests-05.jpg', title: 'Institution Team Gathering', tag: 'Community' },
-  { src: '/achievements/auditorium-reception-guests-06.jpg', title: 'Auditorium Archive', tag: 'Highlights' },
+  { src: '/achievements/innoclash-26-first-prize-winner.jpg?v=2', title: "InnoClash '26 — 1st Prize", tag: 'SDG Winner' },
+  { src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg?v=2', title: 'Cheque & Trophy Ceremony', tag: 'Hackathon' },
+  { src: '/achievements/alumni-appreciation-led-backdrop.jpg?v=2', title: 'Alumni Honor Backdrop', tag: 'Recognition' },
+  { src: '/achievements/live-jury-product-demo.jpg?v=2', title: 'Smart Panel Jury Demo', tag: 'Evaluation' },
+  { src: '/achievements/technical-pitch-qa-session.jpg?v=2', title: 'Technical Pitch & Q&A', tag: 'Presentation' },
+  { src: '/achievements/hackathon-booth-showcase.jpg?v=2', title: 'Expo Booth Walkthrough', tag: 'Prototype' },
+  { src: '/achievements/faculty-prototype-evaluation.jpg?v=2', title: 'Faculty Prototype Review', tag: 'Mentorship' },
+  { src: '/achievements/hall-portrait-with-faculty.jpg?v=2', title: 'Campus Mentor Moment', tag: 'Faculty' },
+  { src: '/achievements/plaque-portrait-alumni-mentor.jpg?v=2', title: 'Token of Gratitude Plaque', tag: 'Alumni' },
+  { src: '/achievements/plaque-portrait-faculty-01.jpg?v=2', title: 'Academic Felicitation I', tag: 'Honor' },
+  { src: '/achievements/plaque-portrait-faculty-02.jpg?v=2', title: 'Academic Felicitation II', tag: 'Plaque' },
+  { src: '/achievements/plaque-portrait-faculty-03.jpg?v=2', title: 'Faculty Appreciation', tag: 'Award' },
+  { src: '/achievements/plaque-portrait-faculty-04.jpg?v=2', title: 'Educator Recognition', tag: 'Milestone' },
+  { src: '/achievements/annual-day-stage-award-01.jpg?v=2', title: 'Annual Day Stage I', tag: 'Ceremony' },
+  { src: '/achievements/annual-day-stage-award-02.jpg?v=2', title: 'Annual Day Stage II', tag: 'Celebration' },
+  { src: '/achievements/annual-day-stage-award-03.jpg?v=2', title: 'Stage Felicitation I', tag: 'Leadership' },
+  { src: '/achievements/annual-day-stage-award-04.jpg?v=2', title: 'Stage Felicitation II', tag: 'Honor' },
+  { src: '/achievements/annual-day-stage-award-05.jpg?v=2', title: 'Dignitary Award Presentation', tag: 'Stage' },
+  { src: '/achievements/annual-day-stage-award-06.jpg?v=2', title: 'Alumni Award Tribute', tag: 'Campus' },
+  { src: '/achievements/annual-day-stage-award-07.jpg?v=2', title: 'Main Stage Commendation', tag: 'Alumni' },
+  { src: '/achievements/annual-day-stage-award-08.jpg?v=2', title: 'Evening Ceremony Honor', tag: 'Recognition' },
+  { src: '/achievements/annual-day-stage-duo.jpg?v=2', title: 'Alumni Plaque Portrait', tag: 'Gratitude' },
+  { src: '/achievements/annual-day-stage-group-01.jpg?v=2', title: 'Faculty & Alumni Group I', tag: 'Celebration' },
+  { src: '/achievements/annual-day-stage-group-02.jpg?v=2', title: 'Faculty & Alumni Group II', tag: 'Team' },
+  { src: '/achievements/auditorium-reception-guests-01.jpg?v=2', title: 'Auditorium Gala Reception I', tag: 'Dignitaries' },
+  { src: '/achievements/auditorium-reception-guests-02.jpg?v=2', title: 'Convocation Guest Group', tag: 'Event' },
+  { src: '/achievements/auditorium-reception-guests-03.jpg?v=2', title: 'Red Carpet Welcome', tag: 'Leadership' },
+  { src: '/achievements/auditorium-reception-guests-04.jpg?v=2', title: 'Annual Gala Celebration', tag: 'Reception' },
+  { src: '/achievements/auditorium-reception-guests-05.jpg?v=2', title: 'Institution Team Gathering', tag: 'Community' },
+  { src: '/achievements/auditorium-reception-guests-06.jpg?v=2', title: 'Auditorium Archive', tag: 'Highlights' },
 ];
 
 type AchievementsAndEducationProps = {
@@ -321,9 +321,9 @@ export function AchievementsAndEducation({
           className="group relative block size-full overflow-hidden bg-[#F3F2EC] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-[#1B1916]"
         >
           <img
-            src="/achievements/virtual-private-world-gate.jpg"
+            src="/achievements/virtual-private-world-gate.jpg?v=2"
             alt="Virtual Private World Portal"
-            loading="lazy"
+            loading="eager"
             decoding="async"
             className="size-full object-cover object-[50%_38%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           />

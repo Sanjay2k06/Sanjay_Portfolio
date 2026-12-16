@@ -5,11 +5,20 @@
   "outputDirectory": "dist",
   "headers": [
     {
-      "source": "/(assets|about|hero|previews|projects|achievements|virtual-world|testimonials|footer|letter|tech-logos)/(.*)",
+      "source": "/assets/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(about|hero|previews|projects|achievements|virtual-world|testimonials|footer|letter|tech-logos)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
         }
       ]
     }

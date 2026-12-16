@@ -15,7 +15,7 @@ const TESTIMONIAL_REVIEWS: DriftReview[] = [
     tone: 'obsidian',
     figure: '1st Prize',
     figureLabel: "InnoClash '26 International Hackathon — SDG Winner",
-    image: '/achievements/innoclash-26-sdg-winner-ceremony.jpg',
+    image: '/achievements/innoclash-26-sdg-winner-ceremony.jpg?v=2',
     focus: '50% 35%',
     quote: 'AI-powered URL, email & site threat intelligence presented live to jury.',
     name: 'Rajalakshmi Institute of Technology',
@@ -33,7 +33,7 @@ const TESTIMONIAL_REVIEWS: DriftReview[] = [
   {
     kind: 'photo',
     tone: 'paper',
-    image: '/achievements/alumni-appreciation-led-backdrop.jpg',
+    image: '/achievements/alumni-appreciation-led-backdrop.jpg?v=2',
     focus: '50% 25%',
     quote:
       'Honored on Annual Day stage for designing and delivering the school’s digital web presence.',
@@ -52,7 +52,7 @@ const TESTIMONIAL_REVIEWS: DriftReview[] = [
   {
     kind: 'photo',
     tone: 'paper',
-    image: '/testimonials/live-hardware-booth-demo.jpg',
+    image: '/testimonials/live-hardware-booth-demo.jpg?v=2',
     focus: '55% 45%',
     quote:
       'Live technical walkthrough at the campus innovation expo — demonstrating connected hardware and interactive software dashboards directly to peers and attendees.',
@@ -71,7 +71,7 @@ const TESTIMONIAL_REVIEWS: DriftReview[] = [
   {
     kind: 'photo',
     tone: 'paper',
-    image: '/achievements/innoclash-26-first-prize-winner.jpg',
+    image: '/achievements/innoclash-26-first-prize-winner.jpg?v=2',
     focus: '50% 35%',
     quote: 'Real-world engineering execution spanning cybersecurity, vision AI, and responsive web.',
     name: "InnoClash '26 Jury",

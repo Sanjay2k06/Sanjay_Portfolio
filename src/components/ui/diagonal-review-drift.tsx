@@ -250,7 +250,7 @@ function ReviewCard({
             src={review.image}
             alt={review.name}
             draggable={false}
-            loading="lazy"
+            loading="eager"
             decoding="async"
             style={{ objectPosition: review.focus }}
             className={`w-full shrink-0 select-none rounded-[12px] object-cover ${
@@ -273,7 +273,7 @@ function ReviewCard({
             src={review.image}
             alt={review.figureLabel ?? review.name}
             draggable={false}
-            loading="lazy"
+            loading="eager"
             decoding="async"
             style={{ objectPosition: review.focus ?? "50% 35%" }}
             className={`w-full shrink-0 select-none rounded-[12px] object-cover ${
