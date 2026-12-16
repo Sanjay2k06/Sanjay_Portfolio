@@ -71,26 +71,36 @@ const ACHIEVEMENT_TILES: TunnelImage[] = [
 ];
 
 const MORPH_HERO_ITEMS: ScrollMorphCardItem[] = [
-  { src: '/virtual-world/01-qa-session.jpg', title: 'Interactive Q&A Session', tag: 'Tech Talk' },
-  { src: '/virtual-world/02-live-jury-demo.jpg', title: 'Live System Walkthrough', tag: 'Jury Demo' },
-  { src: '/virtual-world/03-mentor-moment.jpg', title: 'Campus Mentor Moment', tag: 'Guidance' },
-  { src: '/virtual-world/04-gala-reception.jpg', title: 'Annual Gala Reception', tag: 'Dignitaries' },
-  { src: '/virtual-world/05-alumni-plaque.jpg', title: 'Alumni Appreciation', tag: 'Honor' },
-  { src: '/virtual-world/06-annual-day-stage.jpg', title: 'Annual Day Main Stage', tag: 'Ceremony' },
-  { src: '/virtual-world/07-gratitude-award.jpg', title: 'Token of Gratitude', tag: 'Milestone' },
-  { src: '/virtual-world/08-faculty-felicitation.jpg', title: 'Faculty Felicitation', tag: 'Educators' },
-  { src: '/achievements/innoclash-26-first-prize-winner.jpg', title: "InnoClash '26 Winner", tag: '1st Prize' },
-  { src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg', title: 'SDG Champion Stage', tag: 'Hackathon' },
-  { src: '/achievements/hackathon-booth-showcase.jpg', title: 'Expo Booth Showcase', tag: 'Hardware' },
-  { src: '/achievements/technical-pitch-qa-session.jpg', title: 'Technical Defense', tag: 'Pitch' },
-  { src: '/achievements/live-jury-product-demo.jpg', title: 'Product Live Review', tag: 'Evaluation' },
-  { src: '/achievements/plaque-portrait-alumni-mentor.jpg', title: 'Mentor Appreciation', tag: 'Campus' },
-  { src: '/achievements/annual-day-stage-duo.jpg', title: 'Stage Recognition', tag: 'Alumni' },
-  { src: '/achievements/annual-day-stage-group-01.jpg', title: 'Leadership Group', tag: 'Awards' },
-  { src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Embedded Hardware', tag: 'ESP32 · IoT' },
-  { src: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Cipher Security', tag: 'ML · Cyber' },
-  { src: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'Interface Craft', tag: 'React · TS' },
-  { src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=480&q=75&fm=webp', title: 'System Engineering', tag: 'Full Stack' },
+  { src: '/achievements/innoclash-26-first-prize-winner.jpg', title: "InnoClash '26 — 1st Prize", tag: 'SDG Winner' },
+  { src: '/achievements/innoclash-26-sdg-winner-ceremony.jpg', title: 'Cheque & Trophy Ceremony', tag: 'Hackathon' },
+  { src: '/achievements/alumni-appreciation-led-backdrop.jpg', title: 'Alumni Honor Backdrop', tag: 'Recognition' },
+  { src: '/achievements/live-jury-product-demo.jpg', title: 'Smart Panel Jury Demo', tag: 'Evaluation' },
+  { src: '/achievements/technical-pitch-qa-session.jpg', title: 'Technical Pitch & Q&A', tag: 'Presentation' },
+  { src: '/achievements/hackathon-booth-showcase.jpg', title: 'Expo Booth Walkthrough', tag: 'Prototype' },
+  { src: '/achievements/faculty-prototype-evaluation.jpg', title: 'Faculty Prototype Review', tag: 'Mentorship' },
+  { src: '/achievements/hall-portrait-with-faculty.jpg', title: 'Campus Mentor Moment', tag: 'Faculty' },
+  { src: '/achievements/plaque-portrait-alumni-mentor.jpg', title: 'Token of Gratitude Plaque', tag: 'Alumni' },
+  { src: '/achievements/plaque-portrait-faculty-01.jpg', title: 'Academic Felicitation I', tag: 'Honor' },
+  { src: '/achievements/plaque-portrait-faculty-02.jpg', title: 'Academic Felicitation II', tag: 'Plaque' },
+  { src: '/achievements/plaque-portrait-faculty-03.jpg', title: 'Faculty Appreciation', tag: 'Award' },
+  { src: '/achievements/plaque-portrait-faculty-04.jpg', title: 'Educator Recognition', tag: 'Milestone' },
+  { src: '/achievements/annual-day-stage-award-01.jpg', title: 'Annual Day Stage I', tag: 'Ceremony' },
+  { src: '/achievements/annual-day-stage-award-02.jpg', title: 'Annual Day Stage II', tag: 'Celebration' },
+  { src: '/achievements/annual-day-stage-award-03.jpg', title: 'Stage Felicitation I', tag: 'Leadership' },
+  { src: '/achievements/annual-day-stage-award-04.jpg', title: 'Stage Felicitation II', tag: 'Honor' },
+  { src: '/achievements/annual-day-stage-award-05.jpg', title: 'Dignitary Award Presentation', tag: 'Stage' },
+  { src: '/achievements/annual-day-stage-award-06.jpg', title: 'Alumni Award Tribute', tag: 'Campus' },
+  { src: '/achievements/annual-day-stage-award-07.jpg', title: 'Main Stage Commendation', tag: 'Alumni' },
+  { src: '/achievements/annual-day-stage-award-08.jpg', title: 'Evening Ceremony Honor', tag: 'Recognition' },
+  { src: '/achievements/annual-day-stage-duo.jpg', title: 'Alumni Plaque Portrait', tag: 'Gratitude' },
+  { src: '/achievements/annual-day-stage-group-01.jpg', title: 'Faculty & Alumni Group I', tag: 'Celebration' },
+  { src: '/achievements/annual-day-stage-group-02.jpg', title: 'Faculty & Alumni Group II', tag: 'Team' },
+  { src: '/achievements/auditorium-reception-guests-01.jpg', title: 'Auditorium Gala Reception I', tag: 'Dignitaries' },
+  { src: '/achievements/auditorium-reception-guests-02.jpg', title: 'Convocation Guest Group', tag: 'Event' },
+  { src: '/achievements/auditorium-reception-guests-03.jpg', title: 'Red Carpet Welcome', tag: 'Leadership' },
+  { src: '/achievements/auditorium-reception-guests-04.jpg', title: 'Annual Gala Celebration', tag: 'Reception' },
+  { src: '/achievements/auditorium-reception-guests-05.jpg', title: 'Institution Team Gathering', tag: 'Community' },
+  { src: '/achievements/auditorium-reception-guests-06.jpg', title: 'Auditorium Archive', tag: 'Highlights' },
 ];
 
 type AchievementsAndEducationProps = {
@@ -180,6 +190,12 @@ export function AchievementsAndEducation({
     if (isBlinking || tunnelLocked || morphActive || showContactSplash) return;
     timersRef.current.forEach((id) => window.clearTimeout(id));
     timersRef.current = [];
+
+    // Pre-warm all 30 achievement photos during the 6s Tunnel Gallery so ScrollMorphHero appears instantaneously
+    MORPH_HERO_ITEMS.forEach((item) => {
+      const preload = new Image();
+      preload.src = item.src;
+    });
 
     // Lock scroll as soon as user enters the Virtual Private World experience
     setScrollLock(true);
@@ -358,9 +374,9 @@ export function AchievementsAndEducation({
         >
           <ScrollMorphHero
             items={MORPH_HERO_ITEMS}
-            introTitle="Crafted through code, AI & hardware."
-            arcHeading="Explore The Journey"
-            arcDescription="Scroll through twenty milestones and live builds — advancing automatically into direct contact at completion."
+            introTitle="Honors, hackathons & campus milestones."
+            arcHeading="Achievements Archive"
+            arcDescription="Scroll through thirty moments from hackathons, alumni honors, and live showcases — advancing directly to contact upon completion."
             onComplete={pushToContact}
           />
         </div>

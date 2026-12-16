@@ -289,13 +289,14 @@ export default function ScrollMorphHero({
   const contentY = useTransform(smoothMorph, [0.72, 1], [24, 0]);
 
   const isMobile = containerSize.width < 768;
-  // Responsive card dimensions scaling smoothly from 320px mobile to desktop
+  // Responsive card dimensions scaling cleanly for up to 30 achievement cards
+  const baseDesktopW = totalImages > 22 ? 114 : 126;
   const cardWidth = containerSize.width
     ? isMobile
-      ? Math.round(Math.min(104, Math.max(60, containerSize.width * 0.21)))
-      : 126
+      ? Math.round(Math.min(100, Math.max(58, containerSize.width * 0.2)))
+      : baseDesktopW
     : 110;
-  const cardHeight = Math.round(cardWidth * 1.4);
+  const cardHeight = Math.round(cardWidth * 1.38);
 
   return (
     <div
@@ -392,12 +393,19 @@ export default function ScrollMorphHero({
               const arcApexY = (containerSize.height || 800) * (isMobile ? 0.25 : 0.19);
               const arcCenterY = arcApexY + arcRadius;
 
-              const spreadAngle = isMobile ? 108 : 138;
+              const spreadAngle =
+                totalImages > 22
+                  ? isMobile
+                    ? 136
+                    : 180
+                  : isMobile
+                    ? 108
+                    : 138;
               const startAngle = -90 - spreadAngle / 2;
               const step = spreadAngle / Math.max(1, totalImages - 1);
 
               const scrollProgress = Math.min(Math.max(rotateValue / 360, 0), 1);
-              const maxRotation = spreadAngle * 0.85;
+              const maxRotation = spreadAngle * (totalImages > 22 ? 0.92 : 0.85);
               const boundedRotation = -scrollProgress * maxRotation;
 
               const currentArcAngle = startAngle + i * step + boundedRotation;
