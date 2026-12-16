@@ -65,9 +65,6 @@ export function ClientWork() {
           <h2 className="font-display font-bold uppercase tracking-[-0.025em] leading-[1.02] text-2xl sm:text-4xl lg:text-5xl text-[#1B1916]">
             CLIENT WORK.
           </h2>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#645E53]">
-            Scroll to Reveal · Click Card to Open Website
-          </p>
         </div>
 
         <WorksWheel
