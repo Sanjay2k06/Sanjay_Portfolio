@@ -14,6 +14,6 @@ Thumbs.db
 # Vercel local directory
 .vercel
 
-# Duplicate raw source folders (served assets live in public/)
-achievements/
-testimonials_video/
+# Duplicate raw source folders at repo root only (served assets live in public/)
+/achievements/
+/testimonials_video/
