@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Vercel local directory
+.vercel
+
+# Duplicate raw source folders (served assets live in public/)
+achievements/
+testimonials_video/
